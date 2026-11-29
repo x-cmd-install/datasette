@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,686 · **Forks**: 981 · **Open issues**: 2,116 · **Contributors**: 112
+- **Stars**: 11,696 · **Forks**: 982 · **Open issues**: 2,116 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 546 · **Open PRs**: 146 · **Closed issues**: 1622 · **Open issues**: 494 · **Commits**: 3832
+- **Releases**: 180 · **Merged PRs**: 546 · **Open PRs**: 149 · **Closed issues**: 1622 · **Open issues**: 494 · **Commits**: 3832
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 4 | 59 | 20 | 16 | 7 | 250 |
-| last60d | 2026-09-29 | 4 | 68 | 40 | 18 | 14 | 258 |
-| 90d | 2026-08-30 | 9 | 94 | 50 | 32 | 31 | 394 |
-| last180d | 2026-06-01 | 16 | 132 | 70 | 71 | 42 | 656 |
-| 360d | 2025-12-03 | 26 | 178 | 93 | 133 | 46 | 899 |
-| last720d | 2024-12-08 | 33 | 207 | 102 | 217 | 73 | 1169 |
+| 30d | 2026-10-30 | 4 | 59 | 23 | 15 | 5 | 0 |
+| last60d | 2026-09-30 | 4 | 67 | 39 | 17 | 11 | 0 |
+| 90d | 2026-08-31 | 9 | 88 | 53 | 32 | 31 | 0 |
+| last180d | 2026-06-02 | 16 | 132 | 72 | 71 | 42 | 0 |
+| 360d | 2025-12-04 | 25 | 178 | 96 | 133 | 46 | 0 |
+| last720d | 2024-12-09 | 33 | 207 | 105 | 217 | 73 | 1169 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for datasette lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:34:56Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:25:00Z._
