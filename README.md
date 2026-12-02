@@ -14,15 +14,15 @@ x install datasette
 
 ## Code insight
 
-Total: **151,118** lines of code across **360** files in the top 5 languages.
+Total: **158,478** lines of code across **368** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 100,806 | 5,320 | 13,320 | 213 |
-| JavaScript | 19,329 | 1,280 | 1,296 | 32 |
-| ReStructuredText | 19,226 | 0 | 8,141 | 33 |
-| Css | 7,215 | 373 | 823 | 2 |
-| Html | 3,173 | 3 | 326 | 80 |
+| Python | 104,407 | 5,552 | 13,739 | 219 |
+| JavaScript | 22,281 | 1,664 | 1,454 | 35 |
+| ReStructuredText | 19,517 | 0 | 8,250 | 33 |
+| Css | 7,736 | 397 | 875 | 2 |
+| Html | 3,168 | 3 | 339 | 79 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.0a45` (2026-11-15)
-- **Last commit**: 2026-12-01
+- **Latest**: `1.0a47` (2026-11-15)
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 11,721 · **Forks**: 988 · **Open issues**: 2,126 · **Contributors**: 112
+- **Stars**: 11,741 · **Forks**: 990 · **Open issues**: 2,127 · **Contributors**: 115
 
 ## Totals (cumulative)
 
-- **Releases**: 181 · **Merged PRs**: 555 · **Open PRs**: 152 · **Closed issues**: 1626 · **Open issues**: 500 · **Commits**: 4049
+- **Releases**: 183 · **Merged PRs**: 564 · **Open PRs**: 152 · **Closed issues**: 1628 · **Open issues**: 499 · **Commits**: 4116
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 66 | 26 | 17 | 12 | 437 |
-| last60d | 2026-10-02 | 5 | 75 | 41 | 20 | 18 | 466 |
-| 90d | 2026-09-02 | 10 | 94 | 56 | 35 | 36 | 578 |
-| last180d | 2026-06-04 | 17 | 141 | 75 | 74 | 49 | 860 |
-| 360d | 2025-12-06 | 26 | 186 | 99 | 135 | 53 | 1109 |
-| last720d | 2024-12-11 | 34 | 216 | 108 | 220 | 80 | 1386 |
+| 30d | 2026-11-02 | 7 | 74 | 23 | 19 | 11 | 501 |
+| last60d | 2026-10-03 | 7 | 83 | 40 | 22 | 17 | 530 |
+| 90d | 2026-09-03 | 12 | 102 | 55 | 37 | 35 | 642 |
+| last180d | 2026-06-05 | 19 | 149 | 74 | 76 | 48 | 924 |
+| 360d | 2025-12-07 | 28 | 194 | 98 | 137 | 52 | 1173 |
+| last720d | 2024-12-12 | 36 | 224 | 107 | 222 | 79 | 1453 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for datasette lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:36:00Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:46:21Z._
