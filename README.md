@@ -14,15 +14,15 @@ x install datasette
 
 ## Code insight
 
-Total: **158,478** lines of code across **368** files in the top 5 languages.
+Total: **158,485** lines of code across **368** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,407 | 5,552 | 13,739 | 219 |
-| JavaScript | 22,281 | 1,664 | 1,454 | 35 |
+| Python | 104,410 | 5,556 | 13,739 | 219 |
+| JavaScript | 22,283 | 1,664 | 1,454 | 35 |
 | ReStructuredText | 19,517 | 0 | 8,250 | 33 |
 | Css | 7,736 | 397 | 875 | 2 |
-| Html | 3,168 | 3 | 339 | 79 |
+| Html | 3,170 | 3 | 339 | 79 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,37 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0a47` (2026-11-15)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 11,741 · **Forks**: 990 · **Open issues**: 2,127 · **Contributors**: 115
+- **Stars**: 11,765 · **Forks**: 994 · **Open issues**: 2,128 · **Contributors**: 115
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 564 · **Open PRs**: 152 · **Closed issues**: 1628 · **Open issues**: 499 · **Commits**: 4116
+- **Releases**: 183 · **Merged PRs**: 564 · **Open PRs**: 155 · **Closed issues**: 1628 · **Open issues**: 500 · **Commits**: 4118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 7 | 74 | 23 | 19 | 11 | 501 |
-| last60d | 2026-10-03 | 7 | 83 | 40 | 22 | 17 | 530 |
-| 90d | 2026-09-03 | 12 | 102 | 55 | 37 | 35 | 642 |
-| last180d | 2026-06-05 | 19 | 149 | 74 | 76 | 48 | 924 |
-| 360d | 2025-12-07 | 28 | 194 | 98 | 137 | 52 | 1173 |
-| last720d | 2024-12-12 | 36 | 224 | 107 | 222 | 79 | 1453 |
+| 30d | 2026-11-04 | 7 | 74 | 26 | 19 | 12 | 503 |
+| last60d | 2026-10-05 | 7 | 80 | 41 | 22 | 17 | 532 |
+| 90d | 2026-09-05 | 12 | 102 | 58 | 37 | 36 | 644 |
+| last180d | 2026-06-07 | 19 | 149 | 77 | 76 | 49 | 926 |
+| 360d | 2025-12-09 | 28 | 194 | 101 | 137 | 53 | 1175 |
+| last720d | 2024-12-14 | 36 | 224 | 110 | 222 | 78 | 1455 |
+
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/datasette). **2** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.65.5` | ⚠️ outdated |
+| Debian 14 | `0.65.5` | ⚠️ outdated |
+| Homebrew | `0.65.6` | ✅ latest |
+| Nix unstable | `0.65.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +84,4 @@ Install metadata for datasette lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:46:21Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:31:41Z._
