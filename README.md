@@ -47,33 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,790 · **Forks**: 996 · **Open issues**: 2,129 · **Contributors**: 115
+- **Stars**: 11,808 · **Forks**: 998 · **Open issues**: 2,129 · **Contributors**: 115
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 567 · **Open PRs**: 155 · **Closed issues**: 1630 · **Open issues**: 499 · **Commits**: 4144
+- **Releases**: 183 · **Merged PRs**: 567 · **Open PRs**: 156 · **Closed issues**: 1630 · **Open issues**: 499 · **Commits**: 4144
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 7 | 74 | 26 | 21 | 11 | 528 |
-| last60d | 2026-10-06 | 7 | 83 | 40 | 24 | 16 | 557 |
-| 90d | 2026-09-06 | 12 | 105 | 57 | 39 | 35 | 669 |
-| last180d | 2026-06-08 | 19 | 152 | 77 | 77 | 48 | 951 |
-| 360d | 2025-12-10 | 28 | 197 | 101 | 139 | 52 | 1200 |
-| last720d | 2024-12-15 | 36 | 227 | 110 | 224 | 77 | 1481 |
-
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/datasette). **2** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.65.5` | ⚠️ outdated |
-| Debian 14 | `0.65.5` | ⚠️ outdated |
-| Homebrew | `0.65.6` | ✅ latest |
-| Nix unstable | `0.65.2` | ⚠️ outdated |
+| 30d | 2026-11-06 | 7 | 70 | 25 | 20 | 11 | 0 |
+| last60d | 2026-10-07 | 7 | 83 | 40 | 24 | 16 | 0 |
+| 90d | 2026-09-07 | 12 | 105 | 58 | 39 | 35 | 0 |
+| last180d | 2026-06-09 | 19 | 152 | 78 | 77 | 48 | 0 |
+| 360d | 2025-12-11 | 28 | 197 | 102 | 139 | 52 | 0 |
+| last720d | 2024-12-16 | 36 | 227 | 111 | 224 | 77 | 1481 |
 
 ## Improve this data
 
@@ -84,4 +73,4 @@ Install metadata for datasette lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:23:49Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:37:06Z._
