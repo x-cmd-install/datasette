@@ -47,22 +47,33 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,841 · **Forks**: 1,042 · **Open issues**: 2,137 · **Contributors**: 124
+- **Stars**: 11,844 · **Forks**: 1,043 · **Open issues**: 2,137 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 186 · **Merged PRs**: 599 · **Open PRs**: 188 · **Closed issues**: 1637 · **Open issues**: 500 · **Commits**: 4236
+- **Releases**: 186 · **Merged PRs**: 599 · **Open PRs**: 195 · **Closed issues**: 1637 · **Open issues**: 500 · **Commits**: 4236
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 7 | 64 | 58 | 13 | 13 | 389 |
-| last60d | 2026-10-22 | 10 | 112 | 69 | 28 | 16 | 640 |
-| 90d | 2026-09-22 | 11 | 123 | 90 | 33 | 23 | 648 |
-| last180d | 2026-06-24 | 19 | 169 | 114 | 62 | 47 | 886 |
-| 360d | 2025-12-26 | 31 | 228 | 135 | 139 | 55 | 1281 |
-| last720d | 2024-12-31 | 39 | 259 | 145 | 229 | 80 | 1573 |
+| 30d | 2026-11-22 | 7 | 53 | 64 | 12 | 12 | 389 |
+| last60d | 2026-10-23 | 10 | 112 | 76 | 28 | 16 | 640 |
+| 90d | 2026-09-23 | 11 | 123 | 95 | 33 | 23 | 648 |
+| last180d | 2026-06-25 | 19 | 169 | 121 | 62 | 47 | 886 |
+| 360d | 2025-12-27 | 31 | 228 | 142 | 139 | 55 | 1281 |
+| last720d | 2025-01-01 | 39 | 259 | 152 | 229 | 80 | 1573 |
+
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/datasette). **1** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.65.5` | ⚠️ outdated |
+| Debian 14 | `0.65.5` | ⚠️ outdated |
+| Homebrew | `0.65.7` | ✅ latest |
+| Nix unstable | `0.65.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +84,4 @@ Install metadata for datasette lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:15:49Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:21:14Z._
