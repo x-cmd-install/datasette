@@ -7,7 +7,7 @@ about:
   latestVersion: "1.0a49"
   latestRelease: "0.65.7"
   latestPrerelease: "1.0a49"
-  collectedAt: 2027-01-01T07:49:15Z
+  collectedAt: 2027-01-02T07:06:07Z
 timeline:
   created: 2017-10-23
   lastCommit: 2026-12-22
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-08
   lastPrerelease: 2026-12-16
 popularity:
-  star: 11871
+  star: 11876
   watcher: 103
-  fork: 1082
+  fork: 1084
   release: 186
   contributor: 125
-  pullRequest: 1036
+  pullRequest: 1038
   issue: 2147
 language:
   Python: 4819662
@@ -34,39 +34,39 @@ language:
 totalBytes: 6329954
 recent:
   last30d:
-    since: 2026-12-02
-    release: 4
-    mergedPR: 33
-    openPR: 101
-    closedIssue: 5
+    since: 2026-12-03
+    release: 3
+    mergedPR: 31
+    openPR: 102
+    closedIssue: 4
     openIssue: 15
     commit: 91
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 10
     mergedPR: 111
-    openPR: 118
+    openPR: 120
     closedIssue: 27
     openIssue: 23
     commit: 638
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 10
     mergedPR: 120
-    openPR: 135
+    openPR: 137
     closedIssue: 30
     openIssue: 29
     commit: 649
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 19
     mergedPR: 163
-    openPR: 162
+    openPR: 164
     closedIssue: 59
     openIssue: 56
     commit: 822
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 31
     mergedPR: 230
     openPR: 185
@@ -74,7 +74,7 @@ recent:
     openIssue: 63
     commit: 1281
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 39
     mergedPR: 261
     openPR: 195
@@ -90,7 +90,7 @@ total:
   commit: 4238
 ---
 path: /home/runner/.x-repo/github.com/simonw/datasette
-collectedAt: 2027-01-01T07:49:21Z
+collectedAt: 2027-01-02T07:06:13Z
 loc:
   Python:
     code: 113262
