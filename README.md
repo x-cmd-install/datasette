@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,871 · **Forks**: 1,082 · **Open issues**: 2,147 · **Contributors**: 125
+- **Stars**: 11,876 · **Forks**: 1,084 · **Open issues**: 2,147 · **Contributors**: 125
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 4 | 33 | 101 | 5 | 15 | 91 |
-| last60d | 2026-11-02 | 10 | 111 | 118 | 27 | 23 | 638 |
-| 90d | 2026-10-03 | 10 | 120 | 135 | 30 | 29 | 649 |
-| last180d | 2026-07-05 | 19 | 163 | 162 | 59 | 56 | 822 |
-| 360d | 2026-01-06 | 31 | 230 | 185 | 139 | 63 | 1281 |
-| last720d | 2025-01-11 | 39 | 261 | 195 | 228 | 89 | 1572 |
+| 30d | 2026-12-03 | 3 | 31 | 102 | 4 | 15 | 91 |
+| last60d | 2026-11-03 | 10 | 111 | 120 | 27 | 23 | 638 |
+| 90d | 2026-10-04 | 10 | 120 | 137 | 30 | 29 | 649 |
+| last180d | 2026-07-06 | 19 | 163 | 164 | 59 | 56 | 822 |
+| 360d | 2026-01-07 | 31 | 230 | 185 | 139 | 63 | 1281 |
+| last720d | 2025-01-12 | 39 | 261 | 195 | 228 | 89 | 1572 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for datasette lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:49:42Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:06:35Z._
